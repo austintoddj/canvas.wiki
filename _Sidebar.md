@@ -5,3 +5,4 @@
 
 # Getting Started
 * [Installation](https://github.com/austintoddj/canvas/wiki/Installation)
+* [Configuration](https://github.com/austintoddj/canvas/wiki/Configuration)
