@@ -1,5 +1,3 @@
-# Upgrade Guide
-
 Canvas follows [Semantic Versioning](https://semver.org) and increments versions as `MAJOR.MINOR.PATCH` numbers. Major
 versions **will** contain breaking changes, so choose the appropriate guide below for a step-by-step breakdown. Minor
 and patch versions should **never** contain breaking changes, so you can safely update the package by running the
